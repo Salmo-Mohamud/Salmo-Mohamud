@@ -3,8 +3,13 @@
 
 I'm a **data analytics and cybersecurity student** working toward a career in **identity and access management (IAM)**. I practice security hands-on in my own home lab, and I love building fun side projects.
 
-[LinkedIn](https://www.linkedin.com/in/salmo-mohamud-a52506255) · [Email](mailto:Salmomohamud2025@gmail.com)
+[![Email](https://img.shields.io/badge/Email_-say_hi-ff69b4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Salmomohamud2025@gmail.com)
 
+[![Follow ](https://img.shields.io/badge/Follow_me-on_GitHub-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Salmo-Mohamud?tab=followers)
+
+[![Connect](https://img.shields.io/badge/Connect-on_LinkedIn-ff69b4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmo-mohamud-a52506255)
+ 
+---
 ---
 
 ## 🚀 Featured Projects
